@@ -1,0 +1,6 @@
+{
+  "name": "Chia Tiền Phòng",
+  "description": "Ứng dụng offline giúp sinh viên ở trọ chung ghi các khoản chi tiêu và tính toán chia tiền cuối tháng chính xác.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

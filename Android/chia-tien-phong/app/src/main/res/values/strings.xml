@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">Chia Tiền Phòng</string>
+
+    <!-- Điều hướng -->
+    <string name="nav_expenses">Khoản chi</string>
+    <string name="nav_members">Thành viên</string>
+    <string name="nav_results">Kết quả</string>
+
+    <!-- Chung -->
+    <string name="action_add">Thêm</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_edit">Sửa</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_confirm">Xác nhận</string>
+    <string name="action_share">Chia sẻ</string>
+    <string name="action_new_month">Bắt đầu tháng mới</string>
+    <string name="action_select_all">Chọn tất cả</string>
+    <string name="action_clear_all">Bỏ chọn</string>
+    <string name="action_go_to_members">Thêm thành viên</string>
+    <string name="currency_suffix">đ</string>
+
+    <!-- Khoản chi -->
+    <string name="expenses_title">Khoản chi</string>
+    <string name="expenses_total_label">Tổng chi tháng này</string>
+    <string name="expenses_count_format">%1$d khoản chi</string>
+    <string name="expenses_members_count_format">%1$d thành viên</string>
+    <string name="expenses_average_label">Trung bình mỗi người</string>
+    <string name="expenses_empty_title">Chưa có khoản chi nào</string>
+    <string name="expenses_empty_subtitle">Nhấn nút + để ghi lại tiền điện, nước, ăn uống hoặc đồ dùng chung trong phòng.</string>
+    <string name="expenses_add_cd">Thêm khoản chi mới</string>
+    <string name="expenses_payer_label">Người trả: %1$s</string>
+    <string name="expenses_split_count_format">Chia %1$d người</string>
+    <string name="expenses_need_members_title">Cần ít nhất 2 thành viên</string>
+    <string name="expenses_need_members_message">Hãy thêm ít nhất 2 thành viên ở mục Thành viên trước khi tạo khoản chi chung.</string>
+
+    <!-- Form thêm/sửa khoản chi -->
+    <string name="expense_form_add_title">Thêm khoản chi</string>
+    <string name="expense_form_edit_title">Sửa khoản chi</string>
+    <string name="expense_field_description">Nội dung khoản chi</string>
+    <string name="expense_field_description_hint">Ví dụ: Tiền điện tháng 12, Mua gạo</string>
+    <string name="expense_field_amount">Số tiền (VNĐ)</string>
+    <string name="expense_field_amount_hint">Từ 1.000 đến 100.000.000</string>
+    <string name="expense_field_payer">Người trả</string>
+    <string name="expense_field_participants">Những người cùng chia</string>
+    <string name="expense_field_date">Ngày chi</string>
+    <string name="expense_field_date_cd">Chọn ngày chi</string>
+    <string name="expense_delete_confirm_title">Xóa khoản chi?</string>
+    <string name="expense_delete_confirm_message">Bạn có chắc muốn xóa khoản chi “%1$s” (%2$s)? Thao tác này không thể hoàn tác.</string>
+    <string name="expense_delete_cd">Xóa khoản chi</string>
+    <string name="expense_split_preview_title">Dự kiến chia</string>
+    <string name="expense_split_remainder_note">Tiền lẻ được cộng thêm 1 đ cho %1$d người đầu danh sách.</string>
+
+    <!-- Lỗi nhập khoản chi -->
+    <string name="error_description_required">Vui lòng nhập nội dung khoản chi.</string>
+    <string name="error_description_too_long">Nội dung tối đa 60 ký tự.</string>
+    <string name="error_amount_required">Vui lòng nhập số tiền.</string>
+    <string name="error_amount_invalid">Số tiền phải là số nguyên hợp lệ.</string>
+    <string name="error_amount_range">Số tiền phải từ 1.000 đến 100.000.000 đ.</string>
+    <string name="error_payer_required">Vui lòng chọn người trả.</string>
+    <string name="error_participants_required">Vui lòng chọn ít nhất 1 người cùng chia.</string>
+
+    <!-- Thành viên -->
+    <string name="members_title">Thành viên</string>
+    <string name="members_add_cd">Thêm thành viên mới</string>
+    <string name="members_add_title">Thêm thành viên</string>
+    <string name="members_rename_title">Đổi tên thành viên</string>
+    <string name="members_name_label">Tên thành viên</string>
+    <string name="members_name_hint">Ví dụ: Minh, Lan, Hùng</string>
+    <string name="members_empty_title">Chưa có thành viên nào</string>
+    <string name="members_empty_subtitle">Thêm các bạn cùng phòng để bắt đầu ghi khoản chi và tự động tính chia tiền.</string>
+    <string name="members_subtitle_count">Hiện có %1$d thành viên trong phòng</string>
+    <string name="members_expense_usage_format">Có mặt trong %1$d khoản chi</string>
+    <string name="members_no_expenses_yet">Chưa có khoản chi</string>
+    <string name="members_delete_confirm_title">Xóa thành viên?</string>
+    <string name="members_delete_confirm_message">Bạn có chắc muốn xóa thành viên “%1$s” khỏi phòng?</string>
+    <string name="members_cannot_delete_title">Không thể xóa thành viên</string>
+    <string name="members_cannot_delete_message">Không thể xóa “%1$s” vì thành viên này đang có mặt trong %2$d khoản chi (là người trả hoặc người cùng chia). Hãy sửa hoặc xóa các khoản chi liên quan trước.</string>
+    <string name="members_rename_cd">Đổi tên %1$s</string>
+    <string name="members_delete_cd">Xóa %1$s</string>
+
+    <!-- Lỗi nhập thành viên -->
+    <string name="error_member_name_required">Vui lòng nhập tên thành viên.</string>
+    <string name="error_member_name_too_long">Tên thành viên tối đa 30 ký tự.</string>
+    <string name="error_member_name_duplicate">Tên thành viên này đã tồn tại (không phân biệt hoa thường).</string>
+
+    <!-- Kết quả -->
+    <string name="results_title">Kết quả</string>
+    <string name="results_summary_title">Tổng kết từng người</string>
+    <string name="results_paid_label">Đã trả</string>
+    <string name="results_owed_label">Phải chịu</string>
+    <string name="results_diff_label">Chênh lệch</string>
+    <string name="results_status_receive">Được nhận</string>
+    <string name="results_status_pay">Cần trả</string>
+    <string name="results_status_settled">Hòa</string>
+    <string name="results_transfers_title">Gợi ý chuyển tiền</string>
+    <string name="results_transfers_count_format">%1$d lượt chuyển</string>
+    <string name="results_transfer_line_format">%1$s trả %2$s %3$s</string>
+    <string name="results_no_transfers">Mọi người đã hòa tiền, không cần chuyển thêm!</string>
+    <string name="results_empty_title">Chưa có dữ liệu để tính</string>
+    <string name="results_empty_subtitle">Thêm thành viên và ghi các khoản chi để xem bảng tổng kết và gợi ý chuyển tiền tối ưu.</string>
+    <string name="results_share_chooser_title">Chia sẻ kết quả chia tiền</string>
+    <string name="results_share_subject">Kết quả Chia Tiền Phòng</string>
+    <string name="results_new_month_title">Bắt đầu tháng mới?</string>
+    <string name="results_new_month_message">Tất cả %1$d khoản chi hiện tại sẽ bị xóa để bắt đầu kỳ mới. Danh sách thành viên vẫn được giữ nguyên.</string>
+    <string name="results_new_month_done">Đã xóa hết khoản chi. Bắt đầu tháng mới!</string>
+    <string name="results_total_label">Tổng chi</string>
+    <string name="results_balance_check_ok">Tổng chênh lệch: 0 đ (chính xác)</string>
+    <string name="results_share_cd">Chia sẻ kết quả</string>
+    <string name="results_new_month_cd">Bắt đầu tháng mới</string>
+</resources>
